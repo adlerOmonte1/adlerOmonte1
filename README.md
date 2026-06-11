@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4D92,100:00C3FF&height=200&section=header&text=Adler%20Omonte%20Sánchez&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Mobile%20%7C%20AI%20%7C%20Cloud%20Architect&descAlignY=58&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4D92,100:00C3FF&height=200&section=header&text=Adler%20Clin%20Omonte%20Sanchez&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Mobile%20%7C%20AI%20%7C%20Cloud%20Architect&descAlignY=58&descSize=16" />
 
 <p>
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=Full+Stack+%26+Mobile+Developer;AI+%26+Computer+Vision+Engineer;Cloud+Architecture+%7C+Azure+%26+Serverless;Building+scalable+software+from+Peru" alt="Typing SVG" />
